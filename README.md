@@ -1,4 +1,4 @@
-# Mo-bin-ZY<div align="center">
+# MobinZY<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:06b6d4&height=200&section=header&text=Mobin&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Smart%20Contract%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=58&descColor=e2e8f0" />
 
